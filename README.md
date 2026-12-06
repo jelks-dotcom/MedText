@@ -147,24 +147,26 @@ Running the notebook again gives the same files (seed 42).
 ## 6. Project files
 
 ```
-medtext/
-├── MedText_Colab.ipynb     whole project in one notebook (evaluation + Colab interface)
-├── desktop_app.py          Windows desktop app
-├── MedText.bat             double-click shortcut for the desktop app
-├── src/                    the system used by the desktop app
-│   ├── preprocess.py         cleaning, stopwords, negation
-│   ├── spelling.py           spelling correction
-│   ├── features.py           word counts / TF-IDF
-│   ├── naive_bayes.py        Naive Bayes + symptom-term extractor
-│   ├── baseline.py           keyword baseline
-│   ├── pipeline.py           connects everything, input validation
-│   ├── data_loader.py        loads the dataset
-│   └── gui.py, plots.py      web result card, result figures
-├── data/                   dataset, our messy inputs, English word list
-├── results/                saved output of a full run (figures, metrics, tables)
-├── requirements.txt        Python packages
-├── MedText_Contribution_Log.pdf   who did what
-└── README.md               this file
+MedText/
+├── Mandalinao_Valdez_MedText_Colab.ipynb            whole project in one notebook (evaluation + Colab interface)
+├── desktop_app.py                                   Windows desktop app
+├── MedText.bat                                      double-click shortcut for the desktop app
+├── src/                                             the system used by the desktop app
+│   ├── preprocess.py                                  cleaning, stopwords, negation
+│   ├── spelling.py                                    spelling correction
+│   ├── features.py                                    word counts / TF-IDF
+│   ├── naive_bayes.py                                 Naive Bayes + symptom-term extractor
+│   ├── baseline.py                                    keyword baseline
+│   ├── pipeline.py                                    connects everything, input validation
+│   ├── data_loader.py                                 loads the dataset
+│   └── gui.py, plots.py                               web result card, result figures
+├── data/                                            dataset, our messy inputs, English word list
+├── results/                                         saved output of a full run (figures, metrics, tables)
+├── requirements.txt                                 Python packages
+├── Mandalinao_Valdez_DS170_MedText_Report.pdf       project report
+├── Mandalinao_Valdez_MedText_Contribution_Log.pdf   who did what
+├── Valdez_AI_Use_Declaration.pdf                    AI-use declaration (Adrienne)
+└── README.md                                        this file
 ```
 
 ---
@@ -176,7 +178,7 @@ medtext/
 | Adrienne Jill Valdez | NLP pipeline, spelling correction, validation, baseline, desktop app; Naive Bayes training and the symptom-term extractor |
 | Saint Joy A. Mandalinao | Word-count features, cross-validation, evaluation and figures, Colab interface; Naive Bayes prediction |
 
-Full details are in [our contribution log](Mandalinao_Valdez_MedText_Contribution_Log.pdf).. AI use is described in our
+Full details are in [our contribution log](Mandalinao_Valdez_MedText_Contribution_Log.pdf). AI use is described in our
 separate AI-use statement.
 
 ---
