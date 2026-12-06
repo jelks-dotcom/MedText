@@ -28,7 +28,7 @@ conditions. It also shows which of the person's words led to the answer.
 ### Option A: Google Colab (full evaluation and Colab interface)
 
 1. Go to [colab.research.google.com](https://colab.research.google.com) and choose
-   **File → Upload notebook** → `MedText_Colab.ipynb`.
+   **File → Upload notebook** → `Mandalinao_Valdez_MedText_Colab.ipynb`.
 2. Choose **Runtime → Run all**.
 3. Optional: upload `data/train.jsonl` and `data/test.jsonl` to Colab's Files panel first.
    If you don't, the notebook downloads the dataset itself.
