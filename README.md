@@ -176,7 +176,7 @@ medtext/
 | Adrienne Jill Valdez | NLP pipeline, spelling correction, validation, baseline, desktop app; Naive Bayes training and the symptom-term extractor |
 | Saint Joy A. Mandalinao | Word-count features, cross-validation, evaluation and figures, Colab interface; Naive Bayes prediction |
 
-Full details are in [`MedText_Contribution_Log.pdf`](MedText_Contribution_Log.pdf). AI use is described in our
+Full details are in [our contribution log](Mandalinao_Valdez_MedText_Contribution_Log.pdf).. AI use is described in our
 separate AI-use statement.
 
 ---
