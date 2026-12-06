@@ -1,0 +1,142 @@
+{
+  "best_features": "counts",
+  "best_alpha": 0.0005,
+  "best_n_keywords": 200,
+  "cv_naive_bayes": {
+    "counts, alpha=0.0001": 0.944,
+    "counts, alpha=0.0005": 0.9452,
+    "counts, alpha=0.001": 0.9452,
+    "counts, alpha=0.005": 0.9396,
+    "counts, alpha=0.01": 0.9396,
+    "counts, alpha=0.05": 0.944,
+    "counts, alpha=0.1": 0.9419,
+    "counts, alpha=0.5": 0.9155,
+    "counts, alpha=1.0": 0.9047,
+    "tfidf, alpha=0.0001": 0.9365,
+    "tfidf, alpha=0.0005": 0.9373,
+    "tfidf, alpha=0.001": 0.9396,
+    "tfidf, alpha=0.005": 0.9416,
+    "tfidf, alpha=0.01": 0.9392,
+    "tfidf, alpha=0.05": 0.9352,
+    "tfidf, alpha=0.1": 0.9329,
+    "tfidf, alpha=0.5": 0.9148,
+    "tfidf, alpha=1.0": 0.901
+  },
+  "cv_baseline": {
+    "5": 0.5763,
+    "10": 0.6866,
+    "15": 0.7294,
+    "20": 0.757,
+    "30": 0.7943,
+    "50": 0.851,
+    "100": 0.8983,
+    "200": 0.9032,
+    "None": 0.9032
+  },
+  "sklearn_agreement": 1.0,
+  "medtext_naive_bayes": {
+    "accuracy": 0.9245,
+    "macro_precision": 0.9315,
+    "macro_recall": 0.9251,
+    "macro_f1": 0.9256
+  },
+  "keyword_baseline_tuned": {
+    "accuracy": 0.8774,
+    "macro_precision": 0.8891,
+    "macro_recall": 0.8793,
+    "macro_f1": 0.8746
+  },
+  "keyword_baseline_15_untuned": {
+    "accuracy": 0.7877,
+    "macro_precision": 0.8071,
+    "macro_recall": 0.7867,
+    "macro_f1": 0.7784
+  },
+  "top_confusions": [
+    {
+      "true": "peptic ulcer disease",
+      "predicted": "gastroesophageal reflux disease",
+      "count": 3
+    },
+    {
+      "true": "impetigo",
+      "predicted": "chicken pox",
+      "count": 2
+    },
+    {
+      "true": "cervical spondylosis",
+      "predicted": "allergy",
+      "count": 1
+    },
+    {
+      "true": "chicken pox",
+      "predicted": "dengue",
+      "count": 1
+    },
+    {
+      "true": "chicken pox",
+      "predicted": "psoriasis",
+      "count": 1
+    }
+  ],
+  "ablations": {
+    "full system": {
+      "accuracy": 0.9245,
+      "macro_precision": 0.9315,
+      "macro_recall": 0.9251,
+      "macro_f1": 0.9256
+    },
+    "no negation handling": {
+      "accuracy": 0.9245,
+      "macro_precision": 0.9296,
+      "macro_recall": 0.9256,
+      "macro_f1": 0.9259
+    },
+    "no spelling correction": {
+      "accuracy": 0.9245,
+      "macro_precision": 0.9315,
+      "macro_recall": 0.9251,
+      "macro_f1": 0.9256
+    },
+    "tfidf instead of counts": {
+      "accuracy": 0.9245,
+      "macro_precision": 0.9331,
+      "macro_recall": 0.9263,
+      "macro_f1": 0.9258
+    }
+  },
+  "typo_experiment": {
+    "with_spelling": {
+      "accuracy": 0.9198,
+      "macro_precision": 0.9278,
+      "macro_recall": 0.9206,
+      "macro_f1": 0.9211
+    },
+    "without_spelling": {
+      "accuracy": 0.9104,
+      "macro_precision": 0.9176,
+      "macro_recall": 0.9105,
+      "macro_f1": 0.91
+    },
+    "baseline": {
+      "accuracy": 0.8491,
+      "macro_precision": 0.8779,
+      "macro_recall": 0.852,
+      "macro_f1": 0.8512
+    },
+    "example": {
+      "original": "I have a burning sensation in my stomach that comes and goes. It's worse when I eat and when I lie down. I also have heartburn and indigestion.",
+      "with_typos": "I have a burning senation in my sxomach that comes and goes. It's wose when I eat and when I lie down. I also have hertburn and indigestion."
+    }
+  },
+  "messy_inputs": {
+    "n": 22,
+    "medtext_accuracy": 0.7273,
+    "medtext_top3_accuracy": 0.9545,
+    "baseline_accuracy": 0.5455,
+    "rejected": 0,
+    "warned": 0
+  },
+  "test_rejected": 0,
+  "test_warned": 0
+}

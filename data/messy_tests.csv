@@ -1,0 +1,23 @@
+text,expected_label,notes
+"my nose is so runny, my eyes sometimes itchy and when i wake up i had a scratchy trhoat",allergy,"typo, casual"
+"i cant move my knees, its so hard to walk",arthritis,"no apostrophes, short"
+"i cant breath properly, my cough is full with mucus",bronchial asthma,"no apostrophe, 'breath' for 'breathe'"
+"feeling dizzy, arms is very weak and i feel like my arms are numb",cervical spondylosis,"fragment, grammar error"
+"my whhhole body is so itchy, dont like to eat my fever is so high",chicken pox,"typo, run-on, no apostrophe"
+my nose is blocked i always sneezing and cant smell anything,common cold,"run-on, grammar error"
+"may mga red spots ako, nag vovomit, mataas ang fever",dengue,Taglish
+"gusto ko muinom og tubig kanunay, always peeing, cant see clearly, my wounds dont heal quickly",diabetes,Bisaya-English mix
+"i feel nauseous, my mood is changing, i had rash after i took the medicine",drug reaction,casual
+i hhave bumps stuff all over my skin and it is so itchy,fungal infection,"typo, vague 'stuff'"
+"my chest is hurting or i feel a buurn after i eat and when i lie down, im alwas burping",gastroesophageal reflux disease,"typos, no apostrophe"
+"i feel dizzy, worse headache ever i cant seem to focus",hypertension,"run-on, slang 'worse ... ever'"
+"i have sore in my nose, and i see some yellow fluid",impetigo,grammar error
+my skin is noww yellow and my pee is so dark not normal my stomach is also hurting,jaundice,"typo, run-on"
+"i have a high fver and sometimes nanginginig ako, nagsuka pud ko",malaria,"typo, Tagalog/Bisaya mix"
+"grabe akong headahe, dili ko maka tarong og kakita",migraine,"Bisaya, typo"
+my stool is dark i feel so bloated and i dont have appeitite because of my stomach hurting,peptic ulcer disease,"typo, run-on"
+"i cant breath, i have thick phlegm and fever at the same time",pneumonia,no apostrophe
+i have dry red stuff in my skin that is so itchy,psoriasis,vague 'stuff'
+"my fever wwont go away, i have trouble releasing poo due to constipation, and i feel so weak right now",typhoid,"typo, slang 'poo'"
+"when i pee i feel it burning and its so painful, to the point i can see blood in my pee and my abdomen is so hurting",urinary tract infection,"run-on, no apostrophe"
+my legs are swollen and i see some veins,varicose veins,"short, vague"

@@ -1,0 +1,76 @@
+settings: {'alpha': 0.0005, 'features': 'counts'}
+
+ 1. [normal ] PASS  ([ours] casual, no apostrophes)
+     input:    'i cant move my knees, its so hard to walk'
+     expected: classify / arthritis
+     got:      classify / arthritis (100%)
+ 2. [normal ] PASS  ([ours] typo, run-on)
+     input:    'my skin is noww yellow and my pee is so dark not normal my stomach is also hurting'
+     expected: classify / jaundice
+     got:      classify / jaundice (100%)   spelling: noww->now
+ 3. [normal ] PASS  ([ours] typos)
+     input:    'my chest is hurting or i feel a buurn after i eat and when i lie down, im alwas burping'
+     expected: classify / gastroesophageal reflux disease
+     got:      classify / gastroesophageal reflux disease (98%)   spelling: buurn->burn, alwas->always
+ 4. [normal ] PASS  ([ours] run-on)
+     input:    'when i pee i feel it burning and its so painful, to the point i can see blood in my pee and my abdomen is so hurting'
+     expected: classify / urinary tract infection
+     got:      classify / urinary tract infection (100%)
+ 5. [edge   ] PASS  ([ours] misspelled word)
+     input:    'my nose is so runny, my eyes sometimes itchy and when i wake up i had a scratchy trhoat'
+     expected: classify / allergy
+     got:      classify / allergy (100%)   spelling: trhoat->throat
+ 6. [edge   ] PASS  ([ours] Taglish)
+     input:    'may mga red spots ako, nag vovomit, mataas ang fever'
+     expected: classify / dengue
+     got:      classify / dengue (100%)   spelling: vovomit->vomit
+ 7. [edge   ] FAIL  ([ours] Tagalog/Bisaya mix)
+     input:    'i have a high fver and sometimes nanginginig ako, nagsuka pud ko'
+     expected: classify / malaria
+     got:      classify / urinary tract infection (59%)   spelling: fver->fever
+ 8. [edge   ] FAIL  ([ours] mostly Bisaya)
+     input:    'grabe akong headahe, dili ko maka tarong og kakita'
+     expected: classify / migraine
+     got:      classify / urinary tract infection (100%)   spelling: grabe->grade, headahe->headache, maka->make, tarong->strong
+ 9. [edge   ] PASS  (negation)
+     input:    'My chest hurts and I cough up brown phlegm, but I have no fever'
+     expected: classify / pneumonia
+     got:      classify / pneumonia (100%)
+10. [edge   ] PASS  (only denied symptoms (negation to clause end))
+     input:    'dont haev fever and muscle ache'
+     expected: reject
+     got:      reject / - (0%)
+11. [edge   ] PASS  (a denied list with commas and typos)
+     input:    'i dont have joint pain, muscke pain and couugh'
+     expected: reject
+     got:      reject / - (0%)   spelling: NOT_muscke->NOT_muscle, NOT_couugh->NOT_cough
+12. [edge   ] PASS  (one denied and one present symptom)
+     input:    'i dont have fever and have muscle ache'
+     expected: classify
+     got:      classify / cervical spondylosis (27%)
+13. [edge   ] PASS  (one word)
+     input:    'headache'
+     expected: warn
+     got:      warn / malaria (34%)
+14. [edge   ] PASS  (vague input)
+     input:    'I feel tired'
+     expected: warn
+     got:      warn / bronchial asthma (24%)
+15. [failure] PASS  (empty input)
+     input:    ''
+     expected: reject
+     got:      reject / - (0%)
+16. [failure] PASS  (irrelevant text)
+     input:    'What is the weather in Manila tomorrow?'
+     expected: reject
+     got:      reject / - (0%)
+17. [failure] PASS  (nonsense)
+     input:    'asdfgh qwerty zxcvb'
+     expected: reject
+     got:      reject / - (0%)
+18. [failure] FAIL  (condition not in the 22)
+     input:    'I broke my arm falling off my bike'
+     expected: reject
+     got:      warn / gastroesophageal reflux disease (83%)
+
+15/18 functional tests passed

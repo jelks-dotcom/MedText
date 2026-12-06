@@ -1,0 +1,17 @@
+true,predicted,symptom_terms_driving_prediction,text
+peptic ulcer disease,gastroesophageal reflux disease,"heartburn, indigestion, lie, eat, sensation",I have a burning sensation in my stomach that comes and goes. It's worse when I eat and when I lie down. I also have heartburn and indigestion.
+typhoid,urinary tract infection,"running, terrible, stomach, fever, worried",I have a terrible pain in my stomach and I feel really sick. I'm also running a fever. I'm worried that I might have typhoid.
+gastroesophageal reflux disease,peptic ulcer disease,"eat, heartburn, vomit, stomach, pain",I have a lot of heartburn and I feel like I'm choking when I eat. I also have a lot of stomach pain and I vomit a lot.
+common cold,pneumonia,"cough, chills, throat, nasty, run","I've been feeling really run down and feeble. My throat hurts, and I've got a nasty cough. I've also got a lot of chills and a high temperature."
+cervical spondylosis,allergy,"shaky, cough, dry, lightheaded, neck","I've been having neck pain, and I've been feeling lightheaded and shaky. I also have a dry cough, and I'm not as strong as I used to be."
+peptic ulcer disease,gastroesophageal reflux disease,"heartburn, sour, goes, taste, burp","I have a burning pain in my stomach that comes and goes. I feel like I have to burp all the time, and I often feel like I have heartburn. I also have a sour taste in my mouth."
+impetigo,chicken pox,"rash, arms, face, health, red","I'm running a fever and I have a rash on my face, neck, and arms. The rash is painful and red. I'm worried about my health."
+chicken pox,typhoid,"NOT_want, NOT_eat, NOT_anything, headache, fever","I have a fever, headache, and I'm tired all the time. I don't want to eat anything."
+gastroesophageal reflux disease,allergy,"throat, breath, voice, scratchy, sore","I have a sore throat and a scratchy voice every morning. My throat hurts all the time, and I have bad breath. I also burp a lot."
+chicken pox,dengue,"spots, arms, back, red, itchy",I have a lot of red spots on my arms and back. They are itchy and I feel tired all the time. I am worried about what it could be.
+impetigo,chicken pox,"rash, face, red, touch, swollen","I have a rash on my face that is red, swollen, and tender to the touch. It is also very uncomfortable to handle."
+psoriasis,chicken pox,"arms, miserable, life, rashes, making",I have been having a lot of problems with my skin. It is constantly peeling and I have developed rashes on my arms. It is really itchy and it is making my life miserable.
+typhoid,dengue,"chills, NOT_appetite, vomiting, every, night",I have been feeling very tired and weak. I have no appetite. I have been having a fever and chills every night. I have also been vomiting since yesterday.
+drug reaction,gastroesophageal reflux disease,"chest, nausea, bad, hurts",I've been having really bad nausea and my chest hurts. I've been really nervous and I shiver a lot.
+peptic ulcer disease,gastroesophageal reflux disease,"heartburn, indigestion, sensation, goes, burning","I have a burning sensation in my stomach that comes and goes. I also have heartburn, indigestion, and nausea."
+chicken pox,psoriasis,"irritating, rash, red, itchy, body","I've been feeling really itchy all over my body, and I have a rash that's really red and irritating."
